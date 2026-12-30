@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chính sách Quyền riêng tư – DearDay (Lịch Âm &amp; Gia Phả)</title>
+  <style>
+    :root {
+      --bg: #f8f5ef;
+      --surface: #ffffff;
+      --primary: #16383e;
+      --accent: #b88a32;
+      --text: #222629;
+      --muted: #5c666c;
+      --border: #e5dfd3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, #132c31 0%, #1d464d 100%);
+      color: #ffffff;
+      padding: 40px 20px 32px;
+      text-align: center;
+      border-bottom: 3px solid var(--accent);
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      letter-spacing: 0.3px;
+    }
+    header p {
+      margin: 0;
+      color: #d9e4e6;
+      font-size: 0.95rem;
+    }
+    .lang-bar {
+      margin-top: 18px;
+      display: inline-flex;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      padding: 4px;
+      border-radius: 999px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: #e6efef;
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: #f4d58d;
+      color: #152224;
+    }
+    main {
+      max-width: 820px;
+      margin: 28px auto 48px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 26px;
+      box-shadow: 0 6px 24px rgba(22, 56, 62, 0.06);
+    }
+    h2 {
+      color: var(--primary);
+      font-size: 1.18rem;
+      margin-top: 26px;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2:first-child { margin-top: 0; }
+    p, li {
+      font-size: 0.97rem;
+      color: var(--text);
+    }
+    ul {
+      padding-left: 20px;
+      margin-top: 6px;
+    }
+    li { margin-bottom: 6px; }
+    .meta {
+      display: inline-block;
+      background: #f3ecdc;
+      color: #6f4e12;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    a { color: #0f5f6d; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+      padding: 12px 16px 36px;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DearDay – Lịch Âm &amp; Gia Phả</h1>
+    <p>Privacy Policy / Chính sách Quyền riêng tư</p>
+    <div class="lang-bar">
+      <button id="btn-vi" class="lang-btn active" onclick="setLang('vi')">Tiếng Việt</button>
+      <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+      <!-- BẢN TIẾNG VIỆT -->
+      <section id="content-vi">
+        <span class="meta">Hiệu lực từ: 30/12/2026 • Mã gói: com.dearday.app</span>
+
+        <h2>1. Tổng quan &amp; Cam kết bảo mật</h2>
+        <p>
+          Ứng dụng <strong>DearDay – Lịch Âm &amp; Gia Phả</strong> được phát triển theo nguyên tắc ưu tiên hoạt động ngoại tuyến (offline-first) và tôn trọng tối đa quyền riêng tư của người dùng. Chính sách này giải thích rõ cách ứng dụng xử lý dữ liệu cá nhân, quyền thiết bị, quảng cáo và giao dịch mua gói trong ứng dụng.
+        </p>
+
+        <h2>2. Dữ liệu cá nhân được lưu trữ cục bộ</h2>
+        <p>
+          Mọi thông tin bạn nhập vào DearDay đều được lưu trực tiếp trên bộ nhớ nội bộ của thiết bị và <strong>không được tải lên máy chủ của nhà phát triển</strong>, bao gồm:
+        </p>
+        <ul>
+          <li>Lịch cá nhân, ghi chú theo ngày và lịch nhắc nhở.</li>
+          <li>Các cột mốc kỷ niệm, nhật ký dòng thời gian và ảnh đính kèm.</li>
+          <li>Thông tin sơ đồ gia phả (họ tên, quan hệ gia đình, ngày sinh, ngày giỗ âm lịch, ảnh chân dung).</li>
+          <li>Tệp sao lưu ngoại tuyến (.zip) hoặc gói chia sẻ gia phả do chính bạn chủ động xuất và gửi đi.</li>
+        </ul>
+
+        <h2>3. Quyền truy cập trên thiết bị</h2>
+        <ul>
+          <li><strong>Chọn ảnh (Android Photo Picker):</strong> Ứng dụng chỉ đọc đúng bức ảnh bạn chủ động chọn để làm ảnh nền, ảnh đại diện hoặc ảnh nhật ký mà không yêu cầu quyền truy cập toàn bộ thư viện ảnh.</li>
+          <li><strong>Thông báo (Notifications):</strong> Được sử dụng để gửi nhắc nhở ngày giỗ, sinh nhật người thân, cột mốc kỷ niệm và ghi chú lịch đúng thời điểm bạn đã cài đặt.</li>
+        </ul>
+
+        <h2>4. Quảng cáo (Google AdMob)</h2>
+        <p>
+          Phiên bản miễn phí của DearDay có hiển thị quảng cáo thông qua dịch vụ <strong>Google AdMob</strong> để duy trì và phát triển ứng dụng. Google AdMob có thể thu thập và sử dụng một số dữ liệu kỹ thuật nhất định như Mã nhận dạng quảng cáo (Advertising ID), địa chỉ IP ước lượng, thông tin thiết bị và dữ liệu tương tác quảng cáo nhằm phục vụ việc hiển thị quảng cáo, đo lường hiệu quả và chống gian lận.
+        </p>
+        <p>
+          Bạn có thể quản lý hoặc tắt quảng cáo được cá nhân hóa bất cứ lúc nào trong phần <em>Cài đặt Google &gt; Quảng cáo</em> trên điện thoại Android, hoặc đăng ký gói <strong>Xóa quảng cáo</strong> ngay trong ứng dụng. Tham khảo thêm tại:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Chính sách quyền riêng tư của Google</a>.
+        </p>
+
+        <h2>5. Giao dịch mua trong ứng dụng (Gói Xóa quảng cáo)</h2>
+        <p>
+          DearDay cung cấp gói đăng ký xóa quảng cáo (ví dụ: gói 1 năm) được xử lý hoàn toàn thông qua hệ thống thanh toán <strong>Google Play Billing</strong>. Chúng tôi <strong>không thu thập, không truy cập và không lưu trữ</strong> số thẻ ngân hàng, thông tin ví điện tử hay dữ liệu thanh toán của bạn. Ứng dụng chỉ nhận trạng thái xác nhận gói đăng ký hợp lệ từ Google Play để ẩn quảng cáo. Bạn có thể quản lý hoặc hủy gia hạn bất kỳ lúc nào trong mục <em>Thanh toán và gói thuê bao</em> trên Google Play.
+        </p>
+
+        <h2>6. Quyền kiểm soát và xóa dữ liệu của bạn</h2>
+        <p>
+          Vì toàn bộ dữ liệu lịch, kỷ niệm và gia phả nằm trực tiếp trên điện thoại của bạn, bạn có toàn quyền chỉnh sửa, xuất sao lưu hoặc xóa vĩnh viễn bất cứ lúc nào bằng cách xóa từng mục trong ứng dụng, xóa dữ liệu ứng dụng trong Cài đặt Android, hoặc gỡ cài đặt DearDay.
+        </p>
+
+        <h2>7. Quyền riêng tư của trẻ em</h2>
+        <p>
+          Ứng dụng dành cho đối tượng người dùng phổ thông và không cố ý thu thập thông tin định danh cá nhân từ trẻ em dưới 13 tuổi lên máy chủ bên ngoài.
+        </p>
+
+        <h2>8. Thay đổi chính sách &amp; Liên hệ</h2>
+        <p>
+          Chính sách này có thể được cập nhật khi ứng dụng bổ sung tính năng mới. Mọi thay đổi sẽ được công bố ngay tại trang này kèm ngày hiệu lực mới. Nếu bạn có câu hỏi hoặc yêu cầu hỗ trợ, vui lòng liên hệ:
+        </p>
+        <ul>
+          <li>Email hỗ trợ: <a href="mailto:nvt.21590@gmail.com">nvt.21590@gmail.com</a></li>
+        </ul>
+      </section>
+
+      <!-- ENGLISH VERSION -->
+      <section id="content-en" class="hidden">
+        <span class="meta">Effective Date: December 30, 2026 • Package: com.dearday.app</span>
+
+        <h2>1. Overview</h2>
+        <p>
+          <strong>DearDay – Lunar Calendar &amp; Family Tree</strong> is built with an offline-first architecture designed to respect your privacy. This Privacy Policy explains how the app handles local user data, device permissions, advertising, and in-app subscriptions.
+        </p>
+
+        <h2>2. Locally Stored Personal Data</h2>
+        <p>
+          All content you create in DearDay is stored locally on your device and is <strong>not uploaded to any developer-operated server</strong>, including:
+        </p>
+        <ul>
+          <li>Calendar notes, reminders, and personal schedules.</li>
+          <li>Milestones, memory timeline entries, and attached photos.</li>
+          <li>Family tree records (names, relationships, birthdays, lunar memorial dates, and portraits).</li>
+          <li>Offline backup archives (.zip) or family tree packages exported and shared solely at your discretion.</li>
+        </ul>
+
+        <h2>3. Device Permissions</h2>
+        <ul>
+          <li><strong>Photo Selection (Android Photo Picker):</strong> The app accesses only the specific images you manually select for avatars, covers, or memory entries without requesting broad media gallery access.</li>
+          <li><strong>Notifications:</strong> Used solely to deliver local reminders for lunar memorials, family birthdays, milestones, and calendar notes.</li>
+        </ul>
+
+        <h2>4. Advertising (Google AdMob)</h2>
+        <p>
+          The free version of DearDay displays ads provided by <strong>Google AdMob</strong>. AdMob may collect and process technical information such as the Android Advertising ID, approximate IP-based location, device information, and ad interaction metrics to deliver ads, measure performance, and prevent fraud.
+        </p>
+        <p>
+          You can opt out of personalized ads at any time via your Android device settings (<em>Google &gt; Ads</em>), or upgrade to the <strong>Ad-Free Subscription</strong> inside the app. Learn more in
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s Privacy Policy</a>.
+        </p>
+
+        <h2>5. In-App Subscriptions (Google Play Billing)</h2>
+        <p>
+          DearDay offers an optional Ad-Free subscription processed exclusively through <strong>Google Play Billing</strong>. We do <strong>not</strong> collect, access, or store your payment card or billing details. The app only verifies your active subscription status with Google Play to disable ads. Subscriptions can be managed or canceled anytime via Google Play’s <em>Payments &amp; subscriptions</em> settings.
+        </p>
+
+        <h2>6. Data Control &amp; Deletion</h2>
+        <p>
+          Because your calendar, milestone, and family tree records remain exclusively on your device, you can edit, export, or permanently delete them anytime within the app, via Android App Storage settings, or by uninstalling DearDay.
+        </p>
+
+        <h2>7. Children’s Privacy</h2>
+        <p>
+          DearDay is designed for general audiences and does not knowingly collect personal information from children under 13 onto external servers.
+        </p>
+
+        <h2>8. Policy Updates &amp; Contact</h2>
+        <p>
+          We may update this policy as new features are introduced. Updates will be posted on this page with a revised effective date. For any privacy questions or support requests, please contact:
+        </p>
+        <ul>
+          <li>Support Email: <a href="mailto:nvt.21590@gmail.com">nvt.21590@gmail.com</a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 DearDay. All rights reserved.
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      var isVi = lang === 'vi';
+      document.getElementById('content-vi').classList.toggle('hidden', !isVi);
+      document.getElementById('content-en').classList.toggle('hidden', isVi);
+      document.getElementById('btn-vi').classList.toggle('active', isVi);
+      document.getElementById('btn-en').classList.toggle('active', !isVi);
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
